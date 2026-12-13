@@ -146,4 +146,4 @@ function main() {
   }
 }
 
-main();Create https://github.com/02096547312/LangBot/blob/master/web%2Fscripts%2Fcheck-i18n.mjs#L122-L122
+main();
