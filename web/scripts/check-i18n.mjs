@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+https://github.com/02096547312/LangBot/blob/master/web%2Fscripts%2Fcheck-i18n.mjs#!/usr/bin/env node
 /**
  * Check that all i18n locale files have the same keys as en-US.ts (the reference).
  * Reports missing keys (present in en-US but absent in the locale) and
