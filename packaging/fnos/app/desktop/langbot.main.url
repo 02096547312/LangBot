@@ -2,7 +2,7 @@
     "title": "LangBot",
     "icon": "images/icon-256.png",
     "type": "iframe",
-    "protocol": "http",
+    "protocol"https://space.langbot.app/cloud: "http",
     "port": "${wizard_port}",
     "url": "/",
     "allUsers": true
